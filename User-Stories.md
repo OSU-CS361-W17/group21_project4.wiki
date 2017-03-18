@@ -22,5 +22,6 @@ As a player I want an easy and hard mode so that I have options in the kind of g
 ## Confirmation
 * Play the game several times and try to beat it on easy and hard.
 * Observe how many times I lose the game.
+* Observe how long a game takes, on average, for easy and hard.
 * Observe that tricks no longer work to beat the computer.
 
